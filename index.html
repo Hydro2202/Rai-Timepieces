@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rai Timepieces | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="output.css">
+  <link rel="icon" type="image/x-icon" href="img/Logo.png">
+</head>
+<body>
+
+    <header class="bg-slate-900 shadow-lg">
+      <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center space-x-4">
+
+          <img src="img/Logo.png" alt="Rolex Crown Logo" class="w-20 h-auto"/>
+          <div>
+            <h1 class="text-gray-300 text-2xl font-bold">Rai Timepieces</h1>
+            <p class="text-gray-300 text-sm">Timeless Elegance Awaits</p>
+          </div>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Home</a>
+          <a href="about.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">About us</a>
+          <a href="product.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Products</a>
+          <a href="cart.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Cart</a>
+          <a href="login.html" id="login-link" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Login</a>
+          <a href="#" id="profile-link" class="hidden text-gray-300 hover:text-amber-200 transition-colors duration-300">Profile</a>
+        </nav>
+        <button class="md:hidden text-gray-300" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+
+
+    <section class="relative flex flex-col justify-center items-center text-center text-white min-h-screen">
+
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+        <source src="vid/relax.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="content relative z-10 px-4">
+        <h2 class="text-5xl font-extrabold mb-4 text-[#C0C0C0]">Discover Timeless Luxury</h2>
+        <p class="text-lg mb-6 max-w-xl mx-auto">Experience craftsmanship and elegance with our exclusive collection of luxury watches.</p>
+        <a href="product.html" class="btn-custom">Explore Collection</a>
+    </div>
+
+
+    <div class="absolute inset-0 bg-black/50"></div>
+    </section>
+
+
+  
+    <section class="bg-white py-16 px-6">
+      <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+        
+ 
+        <div>
+          <img id="mainImage" src="img/rolex1.png" alt="Rolex" class="w-full rounded-lg shadow-lg mb-6">
+          <div class="flex items-center justify-center space-x-4">
+         
+            <div class="flex space-x-3">
+              <img src="img/rolex1.png" onclick="changeImage(this.src)" class="w-20 h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-[#0A1A2F]">
+              <img src="img/rolex1a.png" onclick="changeImage(this.src)" class="w-20 h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-[#0A1A2F]">
+              <img src="img/rolex1b.png" onclick="changeImage(this.src)" class="w-20 h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-[#0A1A2F]">
+              <img src="img/rolex1c.png" onclick="changeImage(this.src)" class="w-20 h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-[#0A1A2F]">
+            </div>
+
+          </div>
+        </div>
+
+     
+        <div class="flex flex-col justify-center">
+          <h2 class="text-3xl font-bold mb-2">Rolex Datejust 36 Blue Stick Motif Dial <br>126234 2022</h2>
+          <p class="text-gray-600 text-sm mb-6">Product ID #A1790</p>
+
+          <p class="text-4xl font-extrabold text-slate-900 mb-4">₱729,000.00</p>
+
+          <div class="mb-6">
+            <span class="bg-green-600 text-white px-5 py-2 rounded-lg font-semibold">AVAILABLE</span>
+          </div>
+
+          <ul class="list-disc pl-5 space-y-2 mb-6 text-gray-700">
+            <li>Year Model 2022 </li>
+            <li>Case Size 36mm</li>
+            <li>Reference 126234 </li>
+            <li>Sapphire Crystal Glass</li>
+            <li>Inclusions: Complete Set w/ Original Papers</li>
+          </ul>
+
+          <button class="w-full bg-[#0A1A2F] text-[#C0C0C0] py-4 rounded-xl hover:bg-slate-800 transition" onclick="addProductToCart()">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+<!--------------------------------------------------------------------------->
+
+   
+    <section class="inventory-section bg-[#E5E5E5] py-16 px-6">
+    <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-10 text-slate-900">Browse Our Inventory</h2>
+
+   
+        <div class="flex justify-center space-x-8 mb-12">
+        <button class="tab-btn active" data-tab="rolex">ROLEX</button>
+        </div>
+
+      
+        
+        <div id="rolex" class="tab-content grid gap-8 grid-cols-1 sm:grid-cols-2 md:grid-cols-4">
+
+          <!-- Rolex Card 1 -->
+          <a href="product.html" class="watch-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+            <img src="img/rolex5.png" alt="Rolex Blue Dial" class="w-full object-cover">
+            <div class="p-4 text-center">
+              <h3 class="watch-title font-semibold text-gray-900 mb-2">Rolex Datejust 36 Full Yellow Gold Black with Diamonds 36mm</h3>
+              <p class="watch-price font-bold text-gray-800">₱1,549,000.00</p>
+            </div>
+          </a>
+
+          <!-- Rolex Card 2 -->
+          <a href="product.html" class="watch-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+            <img src="img/rolex2.png" alt="Rolex Wimbledon Dial" class="w-full object-cover">
+            <div class="p-4 text-center">
+              <h3 class="watch-title font-semibold text-gray-900 mb-2">Rolex Datejust 36 Wimbledon</h3>
+              <p class="watch-price font-bold text-gray-800">₱809,000.00</p>
+            </div>
+          </a>
+
+          <!-- Rolex Card 3 -->
+          <a href="product.html" class="watch-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+            <img src="img/rolex3.png" alt="Rolex Iced Out Dial" class="w-full object-cover">
+            <div class="p-4 text-center">
+              <h3 class="watch-title font-semibold text-gray-900 mb-2">Rolex Datejust 41 Iced Out Arabic 41mm</h3>
+              <p class="watch-price font-bold text-gray-800">₱1,060,000.00</p>
+            </div>
+          </a>
+
+          <!-- Rolex Card 4 -->
+          <a href="product.html" class="watch-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+            <img src="img/rolex4.png" alt="Rolex Deep Sea Dial" class="w-full object-cover">
+            <div class="p-4 text-center">
+              <h3 class="watch-title font-semibold text-gray-900 mb-2">Rolex Deep Sea - Sea Dweller 44 James Cameron 44mm</h3>
+              <p class="watch-price font-bold text-gray-800">₱949,000.00</p>
+            </div>
+          </a>
+
+        </div>
+
+
+     
+        <div class="text-center mt-12">
+        <a href="product.html" class="btn-custom">View All Products</a>
+        </div>
+    </div>
+    </section>
+
+
+  <footer class="bg-slate-900 mt-30">
+    <div class="container mx-auto px-6 py-6">
+      <div class="flex flex-wrap justify-center space-x-4 space-y-2 md:space-y-0">
+        <a href="about.html" class="text-gray-300 hover:text-white transition-colors duration-300"><i class="fas fa-phone mr-2"></i> Privacy Policy & Terms</a>
+      </div>
+      <p class="text-gray-300 text-center mt-4">© 2025 Raiden Villapando. All Rights Reserved.</p>
+      <p class="text-gray-300 text-center mt-4">Credit to <span class="text-gray-300 text-center mt-4 hover:text-amber-200 transition-colors duration-300 "><a href="https://www.gentry.ph/" target="_blank">Gentry Ph</a></span></p>
+      
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rai Timepieces | Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="output.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="img/Logo.png">
+</head>
+<body class="bg-gray-200 relative">
+
+  <div class="absolute inset-0 bg-repeat opacity-10"
+       style="background-image: radial-gradient(circle,#c0c0c0 10%,transparent 10%),
+              radial-gradient(circle,#c0c0c0 10%,transparent 10%);
+              background-size:20px 20px;
+              background-position:0 0,10px 10px;"></div>
+
+  <div class="relative z-10">
+
+    <header class="bg-slate-900 shadow-lg">
+      <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center space-x-4">
+          <img src="img/Logo.png" alt="Rolex Crown Logo" class="w-20 h-auto"/>
+          <div>
+            <h1 class="text-gray-300 text-2xl font-bold">Rai Timepieces</h1>
+            <p class="text-gray-300 text-sm">Timeless Elegance Awaits</p>
+          </div>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Home</a>
+          <a href="about.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">About us</a>
+          <a href="product.html" class="text-gray-300 hover:text-amber-200transition-colors duration-300">Products</a>
+          <a href="cart.html" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Cart</a>
+          <a href="login.html" id="login-link" class="text-gray-300 hover:text-amber-200 transition-colors duration-300">Login</a>
+        </nav>
+        <button class="md:hidden text-gray-300" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+
+    <main class="bg-gradient-to-br from-slate-900 to-gray-200 min-h-screen flex items-center justify-center py-12">
+      <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center justify-center">
+
+        <div class="lg:w-1/2 w-full mb-8 lg:mb-0 lg:mr-8 text-center lg:text-left">
+          <h2 class="text-4xl font-extrabold text-gray-100 mb-6">Welcome to Rai Timepieces</h2>
+          <p class="text-gray-300 text-lg mb-4 leading-relaxed max-w-xl mx-auto lg:mx-0">
+            Discover the epitome of luxury and craftsmanship with our exclusive collection of timepieces.
+          </p>
+          <p class="text-gray-300 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+            Whether you seek a statement piece or an everyday companion, Rai Timepieces offers unparalleled quality and sophistication.
+          </p>
+        </div>
+
+
+        <div class="backdrop-blur-custom border border-gray-400 rounded-2xl p-8 shadow-2xl w-full lg:w-1/2 max-w-md">
+
+          <div class="flex justify-center mb-8">
+            <button id="login-tab"
+              class="bg-gradient-to-r from-gray-400 to-gray-300 text-slate-900 font-bold px-6 py-3 rounded-l-xl border-r border-slate-900 rounded-r-none">
+              Login
+            </button>
+            <button id="register-tab"
+              class="bg-gradient-to-r from-gray-500 to-gray-400 text-slate-900 font-bold px-6 py-3 rounded-r-xl rounded-l-none">
+              Register
+            </button>
+          </div>
+
+
+          <form id="login-form" class="form-section active space-y-6">
+            <h2 class="text-gray-300 text-xl font-bold text-center">Welcome Back</h2>
+            <input type="email" placeholder="Email"
+              class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <input type="password" placeholder="Password"
+              class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <button type="submit"
+              class="glow-btn w-full bg-gradient-to-r from-gray-400 to-gray-300 hover:from-gray-500 hover:to-gray-400 text-slate-900 font-bold py-4 rounded-xl">
+              Sign In
+            </button>
+          </form>
+
+
+          <form id="register-form" class="form-section space-y-6">
+            <h2 class="text-gray-300 text-xl font-bold text-center">Join the Elite</h2>
+            <input type="text" placeholder="Full Name" class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <input type="email" placeholder="Email" class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <input type="password" placeholder="Password" class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <input type="password" placeholder="Confirm Password" class="w-full p-4 bg-slate-900 text-white border border-gray-400 rounded-xl" required/>
+            <button type="submit"
+              class="glow-btn w-full bg-gradient-to-r from-gray-500 to-gray-400 hover:from-gray-600 hover:to-gray-500 text-slate-900 font-bold py-4 rounded-xl">
+              Create Account
+            </button>
+          </form>
+
+
+          <div id="profile" class="form-section text-center">
+            <h2 class="text-gray-300 text-xl font-bold">Your Profile</h2>
+            <p class="text-gray-300">Welcome back! Explore your perks.</p>
+            <button id="logout-btn"
+              class="glow-btn w-full bg-gradient-to-r from-gray-500 to-gray-400 hover:from-gray-600 hover:to-gray-500 text-slate-900 font-bold py-4 rounded-xl">
+              Logout
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+    
+    <footer class="bg-slate-900 mt-30">
+      <div class="container mx-auto px-6 py-6">
+        <div class="flex flex-wrap justify-center space-x-4 space-y-2 md:space-y-0">
+          <a href="about.html" class="text-gray-300 hover:text-white transition-colors duration-300"><i class="fas fa-phone mr-2"></i> Privacy Policy & Terms</a>
+        </div>
+        <p class="text-gray-300 text-center mt-4">© 2025 Raiden Villapando. All Rights Reserved.</p>
+        <p class="text-gray-300 text-center mt-4">Credit to <span class="text-gray-300 text-center mt-4 hover:text-amber-200 transition-colors duration-300 "><a href="https://www.gentry.ph/" target="_blank">Gentry Ph</a></span></p>
+        
+      </div>
+    </footer>
+  </div>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
